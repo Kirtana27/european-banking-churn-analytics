@@ -2,3 +2,5 @@
 __pycache__/
 European_Bank.csv
 .env
+
+data/raw/
